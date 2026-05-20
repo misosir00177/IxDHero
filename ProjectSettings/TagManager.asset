@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - FxTemporaire
+  - Characters
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Characters
+  - Water
+  - UI
+  - TransformArea
+  - CharacterDontTransform
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Backgrounds
+    uniqueID: 175513849
+    locked: 0
+  - name: CharacterLayer1
+    uniqueID: 4080486119
+    locked: 0
+  - name: ObjectsInFrontCharacter1
+    uniqueID: 162679111
+    locked: 0
+  - name: CharacterLayer2
+    uniqueID: 4028217063
+    locked: 0
+  - name: ObjectsInFrontCharacter2
+    uniqueID: 767896411
+    locked: 0
+  - name: CharacterLayer3
+    uniqueID: 3600126943
+    locked: 0
+  - name: ObjectsInFrontCharacter3
+    uniqueID: 1157337419
+    locked: 0
+  - name: UI
+    uniqueID: 4088949121
+    locked: 0
